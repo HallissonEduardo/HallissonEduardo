@@ -1,12 +1,19 @@
-# Hallisson Eduardo 👋
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)**, atualmente no 2º semestre.
 
-Abaixo estão alguns dos meus projetos, desenvolvidos principalmente para **praticar e aprofundar meus conhecimentos em Python e Programação Orientada a Objetos (POO)**.
+# Olá, eu sou o Hallisson Eduardo 👋
 
-Meu foco é fortalecer minha base em Python antes de iniciar meus estudos em **Java**, buscando evoluir gradualmente meus conhecimentos em desenvolvimento de software.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** (2º semestre), construindo uma base sólida em desenvolvimento de software por meio de projetos práticos.
 
-📧 **Email:** [hallissonedu08@gmail.com](mailto:hallissonedu08@gmail.com)
+### 🎯 Foco principal de estudos
+- Consolidar fundamentos em **Python**, **Programação Orientada a Objetos (POO)** 
+- Fortalecer essa base antes de avançar para os estudos em **Java**.
+
+### 🛠️ O que você encontra nos meus repositórios
+Além de exercícios e projetos voltados à prática de Python e POO, também desenvolvo aplicações variadas para resolver problemas reais e explorar diferentes áreas do desenvolvimento:
+- **Python & Arquitetura:** Aplicações desktop com interface gráfica, sistemas estruturados em MVC/Repository e backends modulares.
+- **Web & Extensões:** Interfaces em TypeScript/Vite e extensões de navegador em JavaScript (incluindo OCR e cache local).
+- **Qualidade & Infraestrutura:** Testes automatizados, Docker e deploy com GitHub Actions.
+
 
 
 
